@@ -19,4 +19,4 @@ I build web apps and desktop apps.
 - [**Cafe Shop POS**](https://github.com/mengchantrakboth-wq/REPO-NAME): desktop POS, group project (Java Swing)
 
 ## Contact
-[GitHub](https://github.com/mengchantrakboth-wq) · [LinkedIn](https://linkedin.com/in/YOUR-LINK) · [Email](mailto:YOUR-EMAIL)
+[GitHub](https://github.com/mengchantrakboth-wq) · [LinkedIn](https://linkedin.com/in/YOUR-LINK) · [Email](mailto:mengchantrakboth@gmail.com)
