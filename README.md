@@ -1,155 +1,68 @@
-# Hi, I'm Both 👋
+<h1 align="center">Hi, I'm Both 👋</h1>
 
-### Full-Stack Web Developer | Backend Development Enthusiast
+<p align="center">
+  <b>Full-Stack Web Developer · Backend Enthusiast</b><br />
+  Computer Science student at the Royal University of Phnom Penh (RUPP), Cambodia
+</p>
 
-I'm a Computer Science student at the **Royal University of Phnom Penh (RUPP), Cambodia**, passionate about building practical software solutions, designing reliable backend systems, and continuously improving my engineering skills.
+<p align="center">
+  <a href="https://github.com/mengchantrakboth-wq"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:mengchantrakboth@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-I enjoy turning ideas into working applications — from designing databases and developing REST APIs to building responsive user interfaces and integrating complete systems.
-
-Currently growing my experience through university studies, personal projects, and professional internship experience.
+I enjoy turning ideas into working applications: designing databases, developing REST APIs, building responsive interfaces and connecting them into complete systems.
 
 ---
 
 ## 🚀 What I'm Up To
 
-- 💻 Building a **Web-based POS System** using Laravel and React.
-- ☕ Developing backend applications with **Spring Boot**.
-- 🌐 Exploring Next.js and modern JavaScript development.
-- 🏢 Gaining professional experience at **ETEC Center**, working with Laravel and Spring Boot backend technologies.
-- 📚 Improving my knowledge of software architecture, database design, API development, and DevOps.
-
----
+- 💻 Building a **web-based POS system** with Laravel and React
+- ☕ Developing backend applications with **Spring Boot**
+- 🌐 Exploring **Next.js** and modern JavaScript
+- 📚 Studying software architecture, database design, API development and DevOps
 
 ## 💼 Experience
 
-**ETEC Center — Full-Stack Web Developer (Internship)**
+**Full-Stack Web Developer Intern · ETEC Center** (July 2026 – Present)
 
-*July 2026 – Present*
-
-- **Laravel Backend:** July 2026 – October 2026
-- **Spring Boot Backend:** November 2026 – Present
-
-Working with backend technologies, database integration, REST API development, and application logic while developing practical software engineering experience.
-
----
+| Focus | Period |
+| --- | --- |
+| Laravel backend | July 2026 – October 2026 |
+| Spring Boot backend | November 2026 – Present |
 
 ## 🛠️ Tech Stack
 
-**Programming Languages**
-
-PHP · Java · JavaScript · Python · C · C++
-
-**Frontend Development**
-
-React.js · Vue.js · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Vite
-
-**Backend Development**
-
-Laravel · Spring Boot · REST APIs · JWT Authentication
-
-**Databases**
-
-MySQL · PostgreSQL
-
-**Tools & Technologies**
-
-Git · GitHub · Postman · IntelliJ IDEA · VS Code · Cisco Packet Tracer
-
----
+| Area | Technologies |
+| --- | --- |
+| **Languages** | PHP, Java, JavaScript, Python, C, C++ |
+| **Frontend** | React, Vue, HTML5, CSS3, Tailwind CSS, Bootstrap, Vite |
+| **Backend** | Laravel, Spring Boot, REST APIs, JWT |
+| **Databases** | MySQL, PostgreSQL |
+| **Tools** | Git, GitHub, Postman, IntelliJ IDEA, VS Code, Cisco Packet Tracer |
 
 ## 📌 Featured Projects
 
-### 🛒 Web POS System
+| Project | Description | Stack |
+| --- | --- | --- |
+| 🛒 **Web POS System** | Point of sale with JWT authentication | Laravel, React, MySQL |
+| 📱 **Phone Shop E-commerce** | Product management and REST API integration | Laravel, Vue 3, MySQL |
+| 🎓 **Learning Management System** | Role-based access control and user management | Laravel, React, MySQL |
+| ☕ **Cafe Shop POS** | Desktop point of sale, built as a group project | Java, Swing |
 
-A web-based Point of Sale application with JWT authentication and a modern frontend.
+[Browse all my repositories →](https://github.com/mengchantrakboth-wq?tab=repositories)
 
-**Tech:** Laravel · React · MySQL
+## 📊 Contribution Activity
 
-[View Repository](https://github.com/mengchantrakboth-wq/REPO-NAME)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mengchantrakboth-wq&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak" />
+</p>
 
-### 📱 Phone Shop E-commerce
-
-An e-commerce application featuring product management and REST API integration.
-
-**Tech:** Laravel · Vue 3 · MySQL
-
-[View Repository](https://github.com/mengchantrakboth-wq/REPO-NAME)
-
-### 🎓 Learning Management System
-
-A learning management platform with role-based access control and user management.
-
-**Tech:** Laravel · React · MySQL
-
-[View Repository](https://github.com/mengchantrakboth-wq/REPO-NAME)
-
-### ☕ Cafe Shop POS
-
-A desktop-based Point of Sale application developed as a group project.
-
-**Tech:** Java · Java Swing
-
-[View Repository](https://github.com/mengchantrakboth-wq/REPO-NAME)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&theme=tokyo-night&hide_border=true&area=true&custom_title=Development%20Activity" width="100%" alt="Development activity over the last 31 days" />
+</p>
 
 ---
 
-## 🎯 Current Learning Goals
-
-- Deepening my Spring Boot and Java knowledge.
-- Improving backend architecture and API design.
-- Learning Next.js and modern full-stack development.
-- Understanding software engineering best practices.
-- Exploring DevOps, deployment, and application infrastructure.
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=mengchantrakboth-wq&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mengchantrakboth-wq\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mengchantrakboth-wq&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mengchantrakboth-wq\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-\</p>
-
----
-
-## 📅 Daily Contribution Activity
-
-\<p align="center">   \<img     src="[https://ghchart.rshah.org/39D353/mengchantrakboth-wq](https://ghchart.rshah.org/39D353/mengchantrakboth-wq)"     alt="Both's GitHub Daily Contribution Calendar"     width="100%"   /> \</p>
-
-\<p align="center">   \<sub>LESS CONTRIBUTION ← ACTIVITY → MORE CONTRIBUTION\</sub> \</p>
-
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&bg_color=0D1117&color=C9D1D9&line=39D353&point=FFFFFF&area=true&area_color=238636&hide_border=true&radius=8&custom_title=Development%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq\&bg_color=0D1117\&color=C9D1D9\&line=39D353\&point=FFFFFF\&area=true\&area_color=238636\&hide_border=true\&radius=8\&custom_title=Development%20Activity)"
-&#x20;   width="100%"
-&#x20;   alt="Development Activity Graph"
-&#x20; />
-\</p>
-
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq\&theme=tokyonight\&hide_border=true)"
-&#x20;   width="70%"
-&#x20;   alt="GitHub Contribution Streak"
-&#x20; />
-\</p>
-
-\<p align="center">
-&#x20; \<sub>CODE · LEARN · BUILD · REPEAT\</sub>
-\</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm always open to connecting with developers, collaborating on projects, and learning new technologies.
-
-- **GitHub:** [@mengchantrakboth-wq](https://github.com/mengchantrakboth-wq)
-- **LinkedIn:** [Connect with me](https://linkedin.com/in/YOUR-LINK)
-- **Email:** [mengchantrakboth@gmail.com](mailto\:mengchantrakboth@gmail.com)
-
----
-
-\<p align="center">
-&#x20; \<i>"Learn continuously. Build consistently. Improve every day."\</i>
-\</p>
+<p align="center">
+  <i>Learn continuously. Build consistently. Improve every day.</i>
+</p>
