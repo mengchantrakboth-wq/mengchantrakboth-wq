@@ -112,14 +112,6 @@ A desktop-based Point of Sale application developed as a group project.
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&bg_color=0D1117&color=C9D1D9&line=39D353&point=FFFFFF&area=true&area_color=238636&hide_border=true&radius=8&custom_title=Development%20Activity"
-    width="100%"
-    alt="Development Activity Graph"
-  />
-</p>
-
-<p align="center">
-  <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq&theme=tokyonight&hide_border=true"
     width="70%"
     alt="GitHub Contribution Streak"
