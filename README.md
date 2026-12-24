@@ -18,6 +18,8 @@ Currently growing my experience through university studies, personal projects, a
 - 🏢 Gaining professional experience at **ETEC Center**, working with Laravel and Spring Boot backend technologies.
 - 📚 Improving my knowledge of software architecture, database design, API development, and DevOps.
 
+---
+
 ## 💼 Experience
 
 **ETEC Center — Full-Stack Web Developer (Internship)**
@@ -28,6 +30,8 @@ Currently growing my experience through university studies, personal projects, a
 - **Spring Boot Backend:** November 2026 – Present
 
 Working with backend technologies, database integration, REST API development, and application logic while developing practical software engineering experience.
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -51,27 +55,43 @@ MySQL · PostgreSQL
 
 Git · GitHub · Postman · IntelliJ IDEA · VS Code · Cisco Packet Tracer
 
+---
+
 ## 📌 Featured Projects
 
 ### 🛒 Web POS System
+
 A web-based Point of Sale application with JWT authentication and a modern frontend.
 
 **Tech:** Laravel · React · MySQL
 
+[View Repository](https://github.com/mengchantrakboth-wq/REPO-NAME)
+
 ### 📱 Phone Shop E-commerce
+
 An e-commerce application featuring product management and REST API integration.
 
 **Tech:** Laravel · Vue 3 · MySQL
 
+[View Repository](https://github.com/mengchantrakboth-wq/REPO-NAME)
+
 ### 🎓 Learning Management System
+
 A learning management platform with role-based access control and user management.
 
 **Tech:** Laravel · React · MySQL
 
+[View Repository](https://github.com/mengchantrakboth-wq/REPO-NAME)
+
 ### ☕ Cafe Shop POS
+
 A desktop-based Point of Sale application developed as a group project.
 
 **Tech:** Java · Java Swing
+
+[View Repository](https://github.com/mengchantrakboth-wq/REPO-NAME)
+
+---
 
 ## 🎯 Current Learning Goals
 
@@ -81,11 +101,31 @@ A desktop-based Point of Sale application developed as a group project.
 - Understanding software engineering best practices.
 - Exploring DevOps, deployment, and application infrastructure.
 
-## 📊 GitHub
+---
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mengchantrakboth-wq&show_icons=true&theme=transparent&hide_border=true)](https://github.com/mengchantrakboth-wq)
+## 📈 Contribution Activity
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mengchantrakboth-wq&layout=compact&theme=transparent&hide_border=true)](https://github.com/mengchantrakboth-wq)
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&bg_color=0D1117&color=C9D1D9&line=39D353&point=FFFFFF&area=true&area_color=238636&hide_border=true&radius=10&custom_title=Development%20Activity"
+    width="100%"
+    alt="Development Activity"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq&theme=transparent&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=C9D1D9&sideLabels=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+<p align="center">
+  <sub>CODE · LEARN · BUILD · REPEAT</sub>
+</p>
+
+---
 
 ## 🤝 Let's Connect
 
@@ -93,8 +133,10 @@ I'm always open to connecting with developers, collaborating on projects, and le
 
 - **GitHub:** [@mengchantrakboth-wq](https://github.com/mengchantrakboth-wq)
 - **LinkedIn:** [Connect with me](https://linkedin.com/in/YOUR-LINK)
-- **Email:** mengchantrakboth@gmail.com
+- **Email:** [mengchantrakboth@gmail.com](mailto:mengchantrakboth@gmail.com)
 
 ---
 
-*"Learn continuously. Build consistently. Improve every day."*
+<p align="center">
+  <i>"Learn continuously. Build consistently. Improve every day."</i>
+</p>
