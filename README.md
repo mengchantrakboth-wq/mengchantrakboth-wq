@@ -103,27 +103,40 @@ A desktop-based Point of Sale application developed as a group project.
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&bg_color=0D1117&color=C9D1D9&line=39D353&point=FFFFFF&area=true&area_color=238636&hide_border=true&radius=10&custom_title=Development%20Activity"
-    width="100%"
-    alt="Development Activity"
-  />
-</p>
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=mengchantrakboth-wq&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mengchantrakboth-wq\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mengchantrakboth-wq&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mengchantrakboth-wq\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\</p>
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq&theme=transparent&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=C9D1D9&sideLabels=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Streak"
-  />
-</p>
+---
 
-<p align="center">
-  <sub>CODE · LEARN · BUILD · REPEAT</sub>
-</p>
+## 📅 Daily Contribution Activity
+
+\<p align="center">   \<img     src="[https://ghchart.rshah.org/39D353/mengchantrakboth-wq](https://ghchart.rshah.org/39D353/mengchantrakboth-wq)"     alt="Both's GitHub Daily Contribution Calendar"     width="100%"   /> \</p>
+
+\<p align="center">   \<sub>LESS CONTRIBUTION ← ACTIVITY → MORE CONTRIBUTION\</sub> \</p>
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&bg_color=0D1117&color=C9D1D9&line=39D353&point=FFFFFF&area=true&area_color=238636&hide_border=true&radius=8&custom_title=Development%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq\&bg_color=0D1117\&color=C9D1D9\&line=39D353\&point=FFFFFF\&area=true\&area_color=238636\&hide_border=true\&radius=8\&custom_title=Development%20Activity)"
+&#x20;   width="100%"
+&#x20;   alt="Development Activity Graph"
+&#x20; />
+\</p>
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq\&theme=tokyonight\&hide_border=true)"
+&#x20;   width="70%"
+&#x20;   alt="GitHub Contribution Streak"
+&#x20; />
+\</p>
+
+\<p align="center">
+&#x20; \<sub>CODE · LEARN · BUILD · REPEAT\</sub>
+\</p>
 
 ---
 
@@ -133,10 +146,10 @@ I'm always open to connecting with developers, collaborating on projects, and le
 
 - **GitHub:** [@mengchantrakboth-wq](https://github.com/mengchantrakboth-wq)
 - **LinkedIn:** [Connect with me](https://linkedin.com/in/YOUR-LINK)
-- **Email:** [mengchantrakboth@gmail.com](mailto:mengchantrakboth@gmail.com)
+- **Email:** [mengchantrakboth@gmail.com](mailto\:mengchantrakboth@gmail.com)
 
 ---
 
-<p align="center">
-  <i>"Learn continuously. Build consistently. Improve every day."</i>
-</p>
+\<p align="center">
+&#x20; \<i>"Learn continuously. Build consistently. Improve every day."\</i>
+\</p>
