@@ -54,11 +54,7 @@ I enjoy turning ideas into working applications: designing databases, developing
 ## 📊 Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mengchantrakboth-wq&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&theme=tokyo-night&hide_border=true&area=true&custom_title=Development%20Activity" width="100%" alt="Development activity over the last 31 days" />
+  <img src="./contribution-matrix.svg" width="100%" alt="Contribution matrix for the last year" />
 </p>
 
 ---
