@@ -103,25 +103,32 @@ A desktop-based Point of Sale application developed as a group project.
 
 ---
 
-## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=mengchantrakboth-wq&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mengchantrakboth-wq\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mengchantrakboth-wq&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mengchantrakboth-wq\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+📊 GitHub Statistics
 
----
+<p align="center">   <img height="170" src="https://github-readme-stats.vercel.app/api?username=mengchantrakboth-wq&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mengchantrakboth-wq&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /> </p>
 
-## 📅 Daily Contribution Activity
+📈 Development Activity
 
-\<p align="center">   \<img     src="[https://ghchart.rshah.org/39D353/mengchantrakboth-wq](https://ghchart.rshah.org/39D353/mengchantrakboth-wq)"     alt="Both's GitHub Daily Contribution Calendar"     width="100%"   /> \</p>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&bg_color=0D1117&color=C9D1D9&line=39D353&point=FFFFFF&area=true&area_color=238636&hide_border=true&radius=8&custom_title=Development%20Activity"
+    width="100%"
+    alt="Development Activity Graph"
+  />
+</p>
 
-\<p align="center">   \<sub>LESS CONTRIBUTION ← ACTIVITY → MORE CONTRIBUTION\</sub> \</p>
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq&theme=tokyonight&hide_border=true"
+    width="70%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
 
-\<p align="center">   \<img     src="[https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq&bg_color=0D1117&color=C9D1D9&line=39D353&point=FFFFFF&area=true&area_color=238636&hide_border=true&radius=8&custom_title=Development%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=mengchantrakboth-wq\&bg_color=0D1117\&color=C9D1D9\&line=39D353\&point=FFFFFF\&area=true\&area_color=238636\&hide_border=true\&radius=8\&custom_title=Development%20Activity)"     width="100%"     alt="Development Activity Graph"   /> \</p>
-
-\<p align="center">   \<img     src="[https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=mengchantrakboth-wq\&theme=tokyonight\&hide_border=true)"     width="70%"     alt="GitHub Contribution Streak"   /> \</p>
-
-\<p align="center">   \<sub>CODE · LEARN · BUILD · REPEAT\</sub> \</p>
-
----
+<p align="center">
+  <sub>CODE · LEARN · BUILD · REPEAT</sub>
+</p>
 
 ## 🤝 Let's Connect
 
