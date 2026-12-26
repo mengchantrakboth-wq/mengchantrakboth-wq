@@ -1,4 +1,4 @@
-# Hi, I'm Both 👋
+# Hi, I'm ChantrakBoth 👋
 
 ### Full-Stack Web Developer | Backend Development Enthusiast
 
